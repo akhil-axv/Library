@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Minimalist monochrome offline book library and e-reader with full-text search, custom typography, and Light, Dark, and Sepia modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

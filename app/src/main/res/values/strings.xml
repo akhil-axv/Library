@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Folio</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_notes">Notes</string>
+    <string name="offline_ready">Offline Ready</string>
+    <string name="offline_mode">Offline Mode</string>
+    <string name="search_library_hint">Search books, authors, or passages…</string>
+    <string name="search_book_hint">Search inside this book…</string>
+    <string name="empty_search_title">No matching passages</string>
+    <string name="empty_search_subtitle">Try another keyword, author name, or genre.</string>
+    <string name="empty_notes_title">No highlights or notes yet</string>
+    <string name="empty_notes_subtitle">Tap any paragraph while reading to bookmark, highlight, or jot down a note.</string>
+</resources>

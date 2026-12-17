@@ -1,0 +1,486 @@
+[
+  {
+    "id": "meditations",
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "genre": "Philosophy",
+    "yearLabel": "175 CE",
+    "coverKey": "philosophy",
+    "readMinutes": 24,
+    "synopsis": "Private philosophical reflections written on campaign by the Roman Emperor Marcus Aurelius on Stoic duty, equanimity, and living in harmony with nature.",
+    "chapters": [
+      {
+        "title": "Book I — Debts and Gratitude",
+        "paragraphs": [
+          "From my grandfather Verus I learned good morals and the government of my temper. From the reputation and remembrance of my father, modesty and a manly character.",
+          "From my mother, piety and beneficence, and abstinence, not only from evil deeds, but even from evil thoughts; and further, simplicity in my way of living, far removed from the habits of the rich.",
+          "From Diognetus, not to busy myself about trifling things, and not to give credit to what was said by miracle-workers and jugglers about incantations and the driving away of daemons; and not to breed quails for fighting, nor to give myself up passionately to such things; and to endure freedom of speech.",
+          "From Rusticus I received the impression that my character required improvement and discipline; and from him I learned not to be led astray to sophistic emulation, nor to writing on speculative matters, nor to delivering little hortatory orations, nor to showing myself off as a man who practices much discipline.",
+          "From Apollonius I learned freedom of will and undeviating steadiness of purpose; and to look to nothing else, not even for a moment, except to reason; and to be always the same, in sharp pains, on the occasion of the loss of a child, and in long illness."
+        ]
+      },
+      {
+        "title": "Book II — Morning Counsel",
+        "paragraphs": [
+          "Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial. All these things happen to them by reason of their ignorance of what is good and evil.",
+          "I cannot be injured by any of them, for no one can fix on me what is ugly, nor can I be angry with my kinsman, nor hate him. For we are made for cooperation, like feet, like hands, like eyelids, like the rows of the upper and lower teeth. To act against one another then is contrary to nature.",
+          "Whatever this is that I am, it is a little flesh and breath, and the ruling part. Throw away thy books; no longer distract thyself: it is not allowed; but as if thou wast now dying, despise the flesh; it is blood and bones and a network, a contexture of nerves, veins, and arteries.",
+          "Do every act of thy life as though it were the very last act of thy life, laying aside all carelessness and passionate aversion from the commands of reason, and all hypocrisy, and self-love, and discontent with the portion which has been given to thee.",
+          "Consider how long a time these things have already been delayed, and how often thou hast received an opportunity from the gods, and yet dost not use it. Limit thyself to the present."
+        ]
+      },
+      {
+        "title": "Book III — The Inner Citadel",
+        "paragraphs": [
+          "We ought to consider not only that our life is daily wasting away and a smaller part of it is left, but another thing also must be taken into the account, that if a man should live longer, it is quite uncertain whether the understanding will still continue sufficient for the comprehension of things.",
+          "Waste not the remainder of thy life in thoughts about others, when thou dost not refer thy thoughts to some object of common utility. For thou losest the opportunity of doing something else when thou hast such thoughts as these: What is such a person doing, and why, and what is he saying?",
+          "A man must stand erect, not be kept erect by others. If thou workest at that which is before thee, following right reason seriously, vigorously, calmly, without allowing anything else to distract thee, but keeping thy divine part pure, thou wilt live happy.",
+          "Never value anything as profitable to thyself which shall compel thee to break thy promise, to lose thy self-respect, to hate any man, to suspect, to curse, to act the hypocrite, or to desire anything which needs walls and curtains."
+        ]
+      },
+      {
+        "title": "Book IV — Retreat Within",
+        "paragraphs": [
+          "Men seek retreats for themselves, houses in the country, seashores, and mountains; and thou too art wont to desire such things very much. But this is altogether a mark of the most common sort of men, for it is in thy power whenever thou shalt choose to retire into thyself.",
+          "Nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul, particularly when he has within him such thoughts that by looking into them he is immediately in perfect tranquility.",
+          "Constantly then give to thyself this retreat, and renew thyself; and let thy principles be brief and fundamental, which, as soon as thou shalt recur to them, will be sufficient to cleanse the soul completely, and to send thee back free from all discontent with the things to which thou returnest.",
+          "The universe is transformation: our life is what our thoughts make it. Take away thy opinion, and then there is taken away the complaint, 'I have been harmed.' Take away the complaint, 'I have been harmed,' and the harm is taken away.",
+          "Observe constantly that all things take place by change, and accustom thyself to consider that the nature of the Universe loves nothing so much as to change the things which are and to make new things like them."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "art_of_war",
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "genre": "Philosophy",
+    "yearLabel": "500 BCE",
+    "coverKey": "philosophy",
+    "readMinutes": 18,
+    "synopsis": "An ancient treatise on strategy, clarity of preparation, adaptability, and achieving decisive advantage without needless conflict.",
+    "chapters": [
+      {
+        "title": "Chapter I — Laying Plans",
+        "paragraphs": [
+          "Sun Tzu said: The art of war is of vital importance to the State. It is a matter of life and death, a road either to safety or to ruin. Hence it is a subject of inquiry which can on no account be neglected.",
+          "The art of war, then, is governed by five constant factors, to be taken into account in one's deliberations, when seeking to determine the conditions obtaining in the field. These are: The Moral Law; Heaven; Earth; The Commander; Method and discipline.",
+          "The Moral Law causes the people to be in complete accord with their ruler, so that they will follow him regardless of their lives, undismayed by any danger. Heaven signifies night and day, cold and heat, times and seasons. Earth comprises distances, great and small; danger and security; open ground and narrow passes.",
+          "All warfare is based on deception. Hence, when able to attack, we must seem unable; when using our forces, we must seem inactive; when we are near, we must make the enemy believe we are far away; when far away, we must make him believe we are near.",
+          "The general who wins a battle makes many calculations in his temple ere the battle is fought. The general who loses a battle makes but few calculations beforehand."
+        ]
+      },
+      {
+        "title": "Chapter II — Waging War",
+        "paragraphs": [
+          "In the operations of war, where there are in the field a thousand swift chariots, as many heavy chariots, and a hundred thousand mail-clad soldiers, with provisions enough to carry them a thousand li, the expenditure at home and at the front will reach the total of a thousand ounces of silver per day.",
+          "When you engage in actual fighting, if victory is long in coming, then men's weapons will grow dull and their ardor will be damped. If you lay siege to a town, you will exhaust your strength.",
+          "There is no instance of a country having benefited from prolonged warfare. It is only one who is thoroughly acquainted with the evils of war that can thoroughly understand the profitable way of carrying it on.",
+          "In war, then, let your great object be victory, not lengthy campaigns. Thus it may be known that the leader of armies is the arbiter of the people's fate, the man on whom it depends whether the nation shall be in peace or in peril."
+        ]
+      },
+      {
+        "title": "Chapter III — Attack by Stratagem",
+        "paragraphs": [
+          "In the practical art of war, the best thing of all is to take the enemy's country whole and intact; to shatter and destroy it is not so good. So, too, it is better to recapture an army entire than to destroy it, to capture a regiment, a detachment or a company entire than to destroy them.",
+          "Hence to fight and conquer in all your battles is not supreme excellence; supreme excellence consists in breaking the enemy's resistance without fighting.",
+          "Thus the highest form of generalship is to balk the enemy's plans; the next best is to prevent the junction of the enemy's forces; the next in order is to attack the enemy's army in the field; and the worst policy of all is to besiege walled cities.",
+          "If you know the enemy and know yourself, you need not fear the result of a hundred battles. If you know yourself but not the enemy, for every victory gained you will also suffer a defeat. If you know neither the enemy nor yourself, you will succumb in every battle."
+        ]
+      },
+      {
+        "title": "Chapter IV — Tactical Dispositions",
+        "paragraphs": [
+          "The good fighters of old first put themselves beyond the possibility of defeat, and then waited for an opportunity of defeating the enemy. To secure ourselves against defeat lies in our own hands, but the opportunity of defeating the enemy is provided by the enemy himself.",
+          "Security against defeat implies defensive tactics; ability to defeat the enemy means taking the offensive. Standing on the defensive indicates insufficient strength; attacking, a superabundance of strength.",
+          "What the ancients called a clever fighter is one who not only wins, but excels in winning with ease. Hence his victories bring him neither reputation for wisdom nor credit for courage. He wins his battles by making no mistakes.",
+          "In battle, there are not more than two methods of attack—the direct and the indirect; yet these two in combination give rise to an endless series of maneuvers. The direct and the indirect lead on to each other in turn. It is like moving in a circle—you never come to an end."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "siddhartha",
+    "title": "Siddhartha",
+    "author": "Hermann Hesse",
+    "genre": "Fiction",
+    "yearLabel": "1922",
+    "coverKey": "fiction",
+    "readMinutes": 26,
+    "synopsis": "A lyrical novel following a young seeker along the rivers of ancient India as he searches beyond doctrine for direct wisdom and stillness.",
+    "chapters": [
+      {
+        "title": "Chapter I — The Son of the Brahman",
+        "paragraphs": [
+          "In the shade of the house, in the sunshine of the riverbank near the boats, in the shade of the Sal-wood forest, in the shade of the fig tree is where Siddhartha grew up, the handsome son of the Brahman, the young falcon, together with his friend Govinda, son of a Brahman.",
+          "The sun tanned his light shoulders by the banks of the river when bathing, performing the sacred ablutions, the sacred offerings. Shadows passed through his quiet eyes in the mango grove while playing as a boy, while his mother sang, while the sacred offerings were made.",
+          "Love stirred in the hearts of the Brahmans' daughters when Siddhartha walked through the streets of the town with his luminous forehead, with the eye of a king, with his slim hips. Yet Siddhartha had begun to feel the seeds of discontent within him.",
+          "He had begun to suspect that his worthy father and his other teachers, the wise Brahmans, had already passed on to him the bulk and best of their wisdom, that they had already poured the sum of their knowledge into his waiting vessel; and the vessel was not full, his intellect was not satisfied, his soul was not at peace.",
+          "One evening, as the sun set over the river, Siddhartha stood motionless beneath the banyan tree and resolved to join the wandering Samanas at dawn."
+        ]
+      },
+      {
+        "title": "Chapter II — With the Samanas",
+        "paragraphs": [
+          "In the evening of that same day they caught up with the ascetics, the gaunt Samanas, and offered them their companionship and obedience. They were accepted. Siddhartha gave his garments to a poor Brahman in the street, keeping only a single loincloth and an earth-colored shawl.",
+          "He ate only once a day, and never anything cooked. He fasted for fifteen days. He fasted for twenty-eight days. The flesh waned from his thighs and cheeks. Feverish dreams flickered from his enlarged eyes; long nails grew slowly on his parched fingers and a dry, shaggy beard grew on his chin.",
+          "A single goal stood before Siddhartha, a single one: to become empty, empty of thirst, empty of wish, empty of dreams, empty of joy and sorrow. To let himself die, to be no more I, to find peace with an emptied heart, to stand open to miracles in unselfish thought.",
+          "Yet as months turned into years, Siddhartha turned to Govinda and spoke quietly: 'We have learned much, Govinda, and there is still much to learn. We are not going around in circles; we are moving upward, the path is a spiral. Yet what have I learned from fasting? Only a brief escape from the self, like sleep.'"
+        ]
+      },
+      {
+        "title": "Chapter III — Awakening",
+        "paragraphs": [
+          "When Siddhartha left the grove where the Buddha, the Perfected One, remained behind, where Govinda remained behind, he felt that in this grove his past life had also remained behind and parted from him. Slowly he walked along, meditating upon this sensation.",
+          "He looked around as if seeing the world for the first time. Beautiful was the world, colorful was the world, strange and mysterious was the world! Here was blue, here was yellow, here was green; the sky flowed and the river flowed; the forest stood rigid and the mountains stood rigid.",
+          "All of it was mysterious and magical, and in the midst of it stood Siddhartha, the awakening one, on the way to himself. All this had always been here, and he had never seen it; he had not been present. Now he was present and belonged to it.",
+          "Meaning and reality were not hidden somewhere behind things; they were in them, in everything. With a lighter step than he had known for years, Siddhartha descended toward the ferry crossing."
+        ]
+      },
+      {
+        "title": "Chapter IV — By the River",
+        "paragraphs": [
+          "Long he stood by the water, gazing into its dark, moving mirror. A deep weariness came over him, yet beneath the weariness moved a quiet curiosity. The river murmured endlessly, carrying leaves, branches, and reflections of passing clouds.",
+          "He remembered the ferryman who had once carried him across without asking for coin, speaking of the river as a teacher that knows neither past nor future, only the unbroken present.",
+          "The ferryman welcomed him back without surprise. 'You have returned,' Vasudeva said simply, handing him a wooden bowl and gesturing toward the hearth. 'The river has kept your place.'",
+          "And so Siddhartha stayed by the water. He learned from the river to listen—to listen with a quiet heart, with a waiting, open soul, without passion, without desire, without judgment, without opinion. Gradually he heard all the voices of the river merge into one single word: perfection."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "metamorphosis",
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "genre": "Fiction",
+    "yearLabel": "1915",
+    "coverKey": "fiction",
+    "readMinutes": 22,
+    "synopsis": "Gregor Samsa wakes one morning transformed into a giant insect, confronting alienation, family obligation, and the fragility of ordinary life.",
+    "chapters": [
+      {
+        "title": "Part I — Awakening",
+        "paragraphs": [
+          "One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.",
+          "The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.",
+          "'What's happened to me?' he thought. It wasn't a dream. His room, a proper human room although a little too small, lay peacefully between its four familiar walls. A collection of textile samples lay spread out on the table—Samsa was a travelling salesman—and above it hung a picture he had recently cut out of an illustrated magazine and housed in a nice, gilded frame.",
+          "Gregor then turned to look out the window at the dull weather. Drops of rain could be heard hitting the pane, which made him feel quite sad. 'How about if I sleep a little bit longer and forget all this nonsense,' he thought, but that was something he was unable to do because he was used to sleeping on his right, and in his present state couldn't get into that position.",
+          "He looked over at the alarm clock, ticking on the chest of drawers. Half past six, and the hands were quietly moving forwards; it was even later than half past, more like quarter to seven. Had the alarm clock not rung? If he missed the seven o'clock train, the chief clerk would soon be knocking at the door."
+        ]
+      },
+      {
+        "title": "Part II — Behind the Closed Door",
+        "paragraphs": [
+          "There was a cautious knock at the door by his head. 'Gregor,' somebody called—it was his mother—'it's quarter to seven. Didn't you want to catch the train?' That gentle voice! Gregor was shocked when he heard his own voice answering, it could hardly be recognized as the voice he had had before.",
+          "As though from deep inside him, there was a persistent horrible squeaking sound mixed in with it, leaving the words clear only for the first moment before distorting them so much that one could not be sure if one had heard them properly.",
+          "Soon his father knocked at one side door, gently but with his fist. 'Gregor, Gregor,' he called, 'what's wrong?' And after a short while he called again with a warning deepness in his voice: 'Gregor! Gregor!' At the other side door his sister came plaintively: 'Gregor? Aren't you well? Do you need anything?'",
+          "With slow, deliberate effort he rocked himself sideways toward the edge of the bed, attempting to swing his lower body onto the polished floorboards. When at last he tumbled onto the rug with a dull thud, silence fell behind all three doors of the apartment."
+        ]
+      },
+      {
+        "title": "Part III — Quiet Hours",
+        "paragraphs": [
+          "It was not until twilight that Gregor awoke from a deep, coma-like sleep. Even if he had not been disturbed, he would probably not have slept much longer, as he felt rested and wide awake, though it seemed to him that a hurried step and a cautious shutting of the door leading to the hall had roused him.",
+          "Light from the electric streetlamps lay palely here and there upon the ceiling and the high parts of the furniture, but down below around Gregor it was dark. Slowly, still awkwardly testing his antennae, he pushed himself toward the door to see what had happened there.",
+          "Beside the door stood a bowl filled with sweetened milk, in which floated small slices of white bread. He almost laughed with joy, for he was far hungrier than he had been in the morning, and he dipped his head almost up to the eyes into the milk.",
+          "Yet to his dismay, the food that had once been his favorite held no savor at all. He drew back quickly and crept beneath the sofa, where the darkness felt safer and quieter than the open floor."
+        ]
+      },
+      {
+        "title": "Part IV — Watching the Street",
+        "paragraphs": [
+          "In the course of the following weeks Gregor grew accustomed to the quiet rhythm of the room. His sister Grete tiptoed in twice a day with scraps and cleared away the untouched plates while Gregor waited discreetly beneath the patterned cloth he had dragged over the sofa.",
+          "His greatest consolation was the window. Though his eyesight was growing dimmer day by day—so that even the hospital across the street, which he had once cursed to see so often, was now scarcely visible—he still propped a chair against the sill and leaned forward to watch the grey sky.",
+          "If it were not for the memory of the freedom he had once felt when gazing out, he might have supposed his window opened onto a desert where the grey earth and the grey sky merged indistinguishably.",
+          "At night, when the street grew still and the lamp across the way flickered, he listened to the distant murmur of voices from the dining room and wondered how long the family could sustain their quiet vigil."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "walden",
+    "title": "Walden",
+    "author": "Henry David Thoreau",
+    "genre": "Essays",
+    "yearLabel": "1854",
+    "coverKey": "poetry",
+    "readMinutes": 25,
+    "synopsis": "Thoreau's account of two years spent in a small cabin beside Walden Pond, examining simplicity, self-reliance, and attention to the natural world.",
+    "chapters": [
+      {
+        "title": "Chapter I — Economy",
+        "paragraphs": [
+          "When I wrote the following pages, or rather the bulk of them, I lived alone, in the woods, a mile from any neighbor, in a house which I had built myself, on the shore of Walden Pond, in Concord, Massachusetts, and earned my living by the labor of my hands only.",
+          "I do not mean to prescribe rules to strong and valiant natures, who will mind their own affairs whether in heaven or hell, and perchance build more magnificently and spend more lavishly than the richest, without ever impoverishing themselves.",
+          "Most men, even in this comparatively free country, through mere ignorance and mistake, are so occupied with the factitious cares and superfluously coarse labors of life that its finer fruits cannot be plucked by them.",
+          "The mass of men lead lives of quiet desperation. What is called resignation is confirmed desperation. From the desperate city you go into the desperate country, and have to console yourself with the bravery of minks and muskrats.",
+          "Let us consider for a moment what most of the trouble and anxiety which I have referred to is about, and how much it is necessary that we be troubled, or at least careful. Our life is frittered away by detail. Simplify, simplify."
+        ]
+      },
+      {
+        "title": "Chapter II — Where I Lived, and What I Lived For",
+        "paragraphs": [
+          "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.",
+          "I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life, to live so sturdily and Spartan-like as to put to rout all that was not life.",
+          "Still we live meanly, like ants; though the fable tells us that we were long ago changed into men; like pygmies we fight with cranes; it is error upon error, and clout upon clout, and our best virtue has for its occasion a superfluous and evitable wretchedness.",
+          "Morning is when I am awake and there is a dawn in me. Moral reform is the effort to throw off sleep. To be awake is to be alive. I have never yet met a man who was quite awake. How could I have looked him in the face?",
+          "Time is but the stream I go a-fishing in. I drink at it; but while I drink I see the sandy bottom and detect how shallow it is. Its thin current slides away, but eternity remains."
+        ]
+      },
+      {
+        "title": "Chapter III — Reading",
+        "paragraphs": [
+          "With a little more deliberation in the choice of their pursuits, all men would perhaps become essentially students and observers, for certainly their nature and destiny are interesting to all alike.",
+          "Books, the oldest and the best, stand naturally and rightfully on the shelves of every cottage. They have no cause of their own to plead, but while they enlighten and sustain the reader his common sense will not refuse them.",
+          "To read well, that is, to read true books in a true spirit, is a noble exercise, and one that will task the reader more than any exercise which the customs of the day esteem. It requires a training such as the athletes underwent, the steady intention almost of the whole life to this object.",
+          "Books must be read as deliberately and reservedly as they were written. It is not enough even to be able to speak the language of that nation by which they are written, for there is a memorable interval between the spoken and the written language."
+        ]
+      },
+      {
+        "title": "Chapter IV — Solitude",
+        "paragraphs": [
+          "This is a delicious evening, when the whole body is one sense, and imbibes delight through every pore. I go and come with a strange liberty in Nature, a part of herself.",
+          "As I walk along the stony shore of the pond in my shirt-sleeves, though it is cool as well as cloudy and windy, and I see nothing special to attract me, all the elements are unusually congenial to me.",
+          "I have never felt lonesome, or in the least oppressed by a sense of solitude, but once, and that was a few weeks after I came to the woods, when, for an hour, I doubted if the near neighborhood of man was not essential to a serene and healthy life.",
+          "I find it wholesome to be alone the greater part of the time. To be in company, even with the best, is soon wearisome and dissipating. I love to be alone. I never found the companion that was so companionable as solitude."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the_prophet",
+    "title": "The Prophet",
+    "author": "Kahlil Gibran",
+    "genre": "Poetry",
+    "yearLabel": "1923",
+    "coverKey": "poetry",
+    "readMinutes": 16,
+    "synopsis": "Twenty-six poetic essays delivered by Almustafa before boarding his homeward ship, reflecting on work, joy, sorrow, love, and stillness.",
+    "chapters": [
+      {
+        "title": "I — The Coming of the Ship",
+        "paragraphs": [
+          "Almustafa, the chosen and the beloved, who was a dawn unto his own day, had waited twelve years in the city of Orphalese for his ship that was to return and bear him back to the isle of his birth.",
+          "And in the twelfth year, on the seventh day of Ielool, the month of reaping, he climbed the hill without the city walls and looked seaward; and he beheld his ship coming with the mist.",
+          "Then the gates of his heart were flung open, and his joy flew far over the sea. And he closed his eyes and prayed in the silences of his soul.",
+          "But as he descended the hill, a sadness came upon him, and he thought in his heart: How shall I go in peace and without sorrow? Nay, not without a wound in the spirit shall I leave this city."
+        ]
+      },
+      {
+        "title": "II — On Work",
+        "paragraphs": [
+          "Then a ploughman said, Speak to us of Work. And he answered, saying: You work that you may keep pace with the earth and the soul of the earth. For to be idle is to become a stranger unto the seasons, and to step out of life's procession, that marches in majesty and proud submission towards the infinite.",
+          "When you work you are a flute through whose heart the whispering of the hours turns to music. Which of you would be a reed, dumb and silent, when all else sings together in unison?",
+          "Always you have been told that work is a curse and labour a misfortune. But I say to you that when you work you fulfil a part of earth's furthest dream, assigned to you when that dream was born.",
+          "Work is love made visible. And if you cannot work with love but only with distaste, it is better that you should leave your work and sit at the gate of the temple and take alms of those who work with joy."
+        ]
+      },
+      {
+        "title": "III — On Joy and Sorrow",
+        "paragraphs": [
+          "Then a woman said, Speak to us of Joy and Sorrow. And he answered: Your joy is your sorrow unmasked. And the selfsame well from which your laughter rises was oftentimes filled with your tears.",
+          "The deeper that sorrow carves into your being, the more joy you can contain. Is not the cup that holds your wine the very cup that was burned in the potter's oven? And is not the lute that soothes your spirit, the very wood that was hollowed with knives?",
+          "When you are joyous, look deep into your heart and you shall find it is only that which has given you sorrow that is giving you joy. When you are sorrowful look again in your heart, and you shall see that in truth you are weeping for that which has been your delight.",
+          "Verily you are suspended like scales between your sorrow and your joy. Only when you are empty are you at standstill and balanced."
+        ]
+      },
+      {
+        "title": "IV — On Time",
+        "paragraphs": [
+          "And an astronomer said, Master, what of Time? And he answered: You would measure time the measureless and the immeasurable. You would adjust your conduct and even direct the course of your spirit according to hours and seasons.",
+          "Of time you would make a stream upon whose bank you would sit and watch its flowing. Yet the timeless in you is aware of life's timelessness, and knows that yesterday is but today's memory and tomorrow is today's dream.",
+          "And that which sings and contemplates in you is still dwelling within the bounds of that first moment which scattered the stars into space.",
+          "Let today embrace the past with remembrance and the future with longing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "relativity",
+    "title": "Relativity: The Special and General Theory",
+    "author": "Albert Einstein",
+    "genre": "Science",
+    "yearLabel": "1916",
+    "coverKey": "science",
+    "readMinutes": 24,
+    "synopsis": "Einstein's lucid exposition written for general readers explaining space, time, simultaneity, and the geometry of curved spacetime.",
+    "chapters": [
+      {
+        "title": "Chapter I — Physical Meaning of Geometrical Propositions",
+        "paragraphs": [
+          "In your schooldays most of you who read this book made acquaintance with the noble building of Euclid's geometry, and you remember—perhaps with more respect than love—the magnificent structure, on the lofty staircase of which you were chased about for uncounted hours by conscientious teachers.",
+          "By reason of our past experience, we would certainly regard everyone with disdain who should pronounce even the most out-of-the-way proposition of this science to be untrue. But perhaps this feeling of proud certainty would leave you immediately if someone were to ask you: 'What, then, do you mean by the assertion that these propositions are true?'",
+          "Geometry sets out from certain conceptions such as 'plane,' 'point,' and 'straight line,' with which we are able to associate more or less definite ideas, and from certain simple propositions (axioms) which, in virtue of these ideas, we are inclined to accept as 'true.'",
+          "If we ask whether the theorems of Euclidean geometry are true in physical space, we must replace the abstract idea of a straight line with concrete objects such as a practically rigid rod or a ray of light."
+        ]
+      },
+      {
+        "title": "Chapter II — The System of Co-ordinates",
+        "paragraphs": [
+          "On the basis of the physical interpretation of distance which has been indicated, we are also in a position to establish the distance between two points on a rigid body by means of measurements. For this purpose we require a 'distance' (rod S) which is to be used once and for all, and which we employ as a standard measure.",
+          "Every description of events in space involves the use of a rigid body to which such events have to be referred. The resulting relationship takes for granted that the laws of Euclidean geometry hold for 'distances,' the 'distance' being represented physically by means of the convention of two marks on a rigid body.",
+          "Suppose a cloud hovers over Trafalgar Square in London. If we wish to determine its position precisely, we drop a plumb-line from the cloud to the square and measure the height along the vertical, in addition to specifying the coordinates on the ground.",
+          "Thus we see that in order to describe the place of an event in space, we always refer to a body of reference—a coordinate system made concrete."
+        ]
+      },
+      {
+        "title": "Chapter III — Space and Time in Classical Mechanics",
+        "paragraphs": [
+          "The purpose of mechanics is to describe how bodies change their position in space with time. I should load my conscience with grave sins against the sacred spirit of lucidity were I to formulate the aims of mechanics in this way, without serious reflection and detailed explanations.",
+          "Let us take a moving railway carriage travelling uniformly along a straight track. I stand at the window of the carriage and drop a stone on the embankment, without throwing it. Disregarding the influence of air resistance, I see the stone descend in a straight line.",
+          "A pedestrian who observes the misdeed from the footpath notices that the stone falls to earth in a parabolic curve. I now ask: Do the 'positions' traversed by the stone lie 'in reality' on a straight line or on a parabola?",
+          "In reality there is no such thing as an independently existing trajectory, but only a trajectory relative to a particular body of reference."
+        ]
+      },
+      {
+        "title": "Chapter IV — On the Idea of Time in Physics",
+        "paragraphs": [
+          "Lightning has struck the rails on our railway embankment at two places A and B far distant from each other. I make the additional assertion that these two lightning flashes occurred simultaneously. If I ask you whether there is sense in this statement, you will answer my question with a decided 'Yes.'",
+          "But if I now approach you with the request to explain to me the sense of the statement more precisely, you find after some consideration that the answer to this question is not so easy as it appears at first sight.",
+          "We need a definition of simultaneity such that this definition supplies us with the method by means of which we can decide by experiment whether or not both the lightning strokes occurred simultaneously.",
+          "As long as this requirement is not satisfied, I allow myself to be deceived as a physicist (and of course the same applies if I am not a physicist), when I imagine that I am able to attach a meaning to the statement of simultaneity. Events which are simultaneous with reference to the embankment are not simultaneous with respect to the moving train."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moby_dick",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "genre": "Fiction",
+    "yearLabel": "1851",
+    "coverKey": "fiction",
+    "readMinutes": 28,
+    "synopsis": "Ishmael signs aboard the whaling ship Pequod under the monomaniacal Captain Ahab in pursuit of the great white whale across the open seas.",
+    "chapters": [
+      {
+        "title": "Chapter I — Loomings",
+        "paragraphs": [
+          "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world.",
+          "It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul; whenever I find myself involuntarily pausing before coffin warehouses, and bringing up the rear of every funeral I meet; then, I account it high time to get to sea as soon as I can.",
+          "This is my substitute for pistol and ball. With a philosophical flourish Cato throws himself upon his sword; I quietly take to the ship. There is nothing surprising in this. If they but knew it, almost all men in their degree, some time or other, cherish very nearly the same feelings towards the ocean with me.",
+          "Look at the crowds of water-gazers on the battery of New York City. Posted like silent sentinels all around the town, stand thousands upon thousands of mortal men fixed in ocean reveries. Nothing will content them but the extremest limit of the land; they must get just as nigh the water as they possibly can without falling in."
+        ]
+      },
+      {
+        "title": "Chapter II — The Carpet-Bag",
+        "paragraphs": [
+          "I stuffed a shirt or two into my old carpet-bag, tucked it under my arm, and started for Cape Horn and the Pacific. Quitting the good city of old Manhatto, I duly arrived in New Bedford. It was a Saturday night in December.",
+          "Much was I disappointed upon learning that the little packet for Nantucket had already sailed, and that no way of reaching that place would offer, till the following Monday.",
+          "As most young candidates for the pains and penalties of whaling stop at this same New Bedford, thence to embark on their voyage, it may as well be related that I, for one, had no idea of so doing. For my mind was made up to sail in no other than a Nantucket craft, because there was a fine, boisterous something about everything connected with that famous old island.",
+          "So I wandered through the frosty, dimly lit streets past swinging signboards creaking in the salt wind, seeking a warm hearth and an honest roof until morning."
+        ]
+      },
+      {
+        "title": "Chapter III — The Spouter-Inn",
+        "paragraphs": [
+          "Entering that gable-ended Spouter-Inn, you found yourself in a wide, low, straggling entry with old-fashioned wainscots, reminding one of the bulwarks of some condemned old craft.",
+          "On one side hung a very large oil-painting so thoroughly besmoked, and every way defaced, that in the unequal cross-lights by which you viewed it, it was only by diligent study and a series of systematic visits to it that you could any way arrive at an understanding of its purpose.",
+          "Such unaccountable masses of shades and shadows, that at first you almost thought some ambitious young artist had endeavored to delineate chaos bewitched. But by dint of much and earnest contemplation, and oft repeated ponderings, a boggy, soggy, squitchy picture truly, enough to drive a nervous man distracted.",
+          "At length, in the center of the canvas, one could discern a black, portentous mass hovering over a three-masted ship struggling in a hurricane—an immense leviathan poised mid-air."
+        ]
+      },
+      {
+        "title": "Chapter IV — Setting Sail",
+        "paragraphs": [
+          "It was a bitter cold morning when the Pequod weighed anchor and swung her bow toward the open Atlantic. Frost rimed the rigging, and every breath hung white against the grey dawn sky.",
+          "The harbor pilots waved once from their skiff as the canvas unfurled and caught the crisp northern gale. Soon the low sandhills of Nantucket sank beneath the horizon, leaving only blue-black swells and wheeling gulls.",
+          "Standing beside the mainmast, I watched the wake lengthen behind us—a silver ribbon unrolling into the unknown, while the hull groaned rhythmically against the endless sea."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "origin_of_species",
+    "title": "On the Origin of Species",
+    "author": "Charles Darwin",
+    "genre": "Science",
+    "yearLabel": "1859",
+    "coverKey": "science",
+    "readMinutes": 22,
+    "synopsis": "Darwin's foundational work on variation, natural selection, and the tangled bank of interconnected life across geological time.",
+    "chapters": [
+      {
+        "title": "Introduction — Voyages and Observations",
+        "paragraphs": [
+          "When on board H.M.S. Beagle, as naturalist, I was much struck with certain facts in the distribution of the inhabitants of South America, and in the geological relations of the present to the past inhabitants of that continent.",
+          "These facts seemed to me to throw some light on the origin of species—that mystery of mysteries, as it has been called by one of our greatest philosophers. On my return home, it occurred to me, in 1837, that something might perhaps be made out on this question by patiently accumulating and reflecting on all sorts of facts which could possibly have any bearing on it.",
+          "After five years' work I allowed myself to speculate on the subject, and drew up some short notes; these I enlarged in 1844 into a sketch of the conclusions, which then seemed to me probable: from that period to the present day I have steadily pursued the same object.",
+          "No one ought to feel surprise at much remaining as yet unexplained in regard to the origin of species and varieties, if he makes due allowance for our profound ignorance in regard to the mutual relations of all the inhabitants of the world."
+        ]
+      },
+      {
+        "title": "Chapter I — Variation Under Domestication",
+        "paragraphs": [
+          "When we look to the individuals of the same variety or sub-variety of our older cultivated plants and animals, one of the first points which strikes us, is, that they generally differ much more from each other, than do the individuals of any one species or variety in a state of nature.",
+          "Looking back to the wide diversity of domesticated pigeons—the carrier, the tumbler, the fantail, the pouter—one can scarcely believe that all descended from a single wild rock-pigeon, yet careful observation reveals unmistakable common inheritance.",
+          "The key is man's power of accumulative selection: nature gives successive variations; man adds them up in certain directions useful to him. In this sense he may be said to make for himself useful breeds."
+        ]
+      },
+      {
+        "title": "Chapter II — Struggle for Existence",
+        "paragraphs": [
+          "Nothing is easier than to admit in words the truth of the universal struggle for life, or more difficult—at least I have found it so—than constantly to bear this conclusion in mind.",
+          "Yet unless it be thoroughly engrained in the mind, I am convinced that the whole economy of nature, with every fact on distribution, rarity, abundance, extinction, and variation, will be dimly seen or quite misunderstood.",
+          "We behold the face of nature bright with gladness, we often see superabundance of food; we do not see, or we forget, that the birds which are idly singing round us mostly live on insects or seeds, and are thus constantly destroying life.",
+          "A struggle for existence inevitably follows from the high rate at which all organic beings tend to increase. Every single organic being around us may be said to be striving to the utmost to increase in numbers."
+        ]
+      },
+      {
+        "title": "Conclusion — The Tangled Bank",
+        "paragraphs": [
+          "It is interesting to contemplate an entangled bank, clothed with many plants of many kinds, with birds singing on the bushes, with various insects flitting about, and with worms crawling through the damp earth, and to reflect that these elaborately constructed forms, so different from each other, and dependent on each other in so complex a manner, have all been produced by laws acting around us.",
+          "These laws, taken in the largest sense, being Growth with Reproduction; Inheritance which is almost implied by reproduction; Variability from the indirect and direct action of the external conditions of life, and from use and disuse.",
+          "There is grandeur in this view of life, with its several powers, having been originally breathed into a few forms or into one; and that, whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "self_reliance",
+    "title": "Self-Reliance & Selected Essays",
+    "author": "Ralph Waldo Emerson",
+    "genre": "Essays",
+    "yearLabel": "1841",
+    "coverKey": "philosophy",
+    "readMinutes": 20,
+    "synopsis": "Emerson's celebrated call to independent thought, nonconformity, intellectual courage, and trust in one's own quiet conviction.",
+    "chapters": [
+      {
+        "title": "Part I — Trust Thyself",
+        "paragraphs": [
+          "I read the other day some verses written by an eminent painter which were original and not conventional. The soul always hears an admonition in such lines, let the subject be what it may. The sentiment they instil is of more value than any thought they may contain.",
+          "To believe your own thought, to believe that what is true for you in your private heart is true for all men—that is genius. Speak your latent conviction, and it shall be the universal sense; for the inmost in due time becomes the outmost.",
+          "A man should learn to detect and watch that gleam of light which flashes across his mind from within, more than the lustre of the firmament of bards and sages. Yet he dismisses without notice his thought, because it is his.",
+          "Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events."
+        ]
+      },
+      {
+        "title": "Part II — Nonconformity",
+        "paragraphs": [
+          "Society everywhere is in conspiracy against the manhood of every one of its members. Society is a joint-stock company, in which the members agree, for the better securing of his bread to each shareholder, to surrender the liberty and culture of the eater.",
+          "The virtue in most request is conformity. Self-reliance is its aversion. It loves not realities and creators, but names and customs.",
+          "Whoso would be a man, must be a nonconformist. He who would gather immortal palms must not be hindered by the name of goodness, but must explore if it be goodness. Nothing is at last sacred but the integrity of your own mind.",
+          "What I must do is all that concerns me, not what the people think. This rule, equally arduous in actual and in intellectual life, may serve for the whole distinction between greatness and meanness."
+        ]
+      },
+      {
+        "title": "Part III — Consistency",
+        "paragraphs": [
+          "The other terror that scares us from self-trust is our consistency; a reverence for our past act or word, because the eyes of others have no other data for computing our orbit than our past acts, and we are loath to disappoint them.",
+          "A foolish consistency is the hobgoblin of little minds, adored by little statesmen and philosophers and divines. With consistency a great soul has simply nothing to do. He may as well concern himself with his shadow on the wall.",
+          "Speak what you think now in hard words, and to-morrow speak what to-morrow thinks in hard words again, though it contradict every thing you said to-day.",
+          "To be great is to be misunderstood. Is it so bad, then, to be misunderstood? Pythagoras was misunderstood, and Socrates, and Newton, and every pure and wise spirit that ever took flesh."
+        ]
+      },
+      {
+        "title": "Part IV — Cause and Effect",
+        "paragraphs": [
+          "Nothing can bring you peace but yourself. Nothing can bring you peace but the triumph of principles. In all my lectures, I have taught one doctrine, namely, the infinitude of the private man.",
+          "Insist on yourself; never imitate. Your own gift you can present every moment with the cumulative force of a whole life's cultivation; but of the adopted talent of another, you have only an extemporaneous half possession.",
+          "Every true man is a cause, a country, and an age; requires infinite spaces and numbers and time fully to accomplish his design; and posterity seem to follow his steps as a train of clients."
+        ]
+      }
+    ]
+  }
+]
